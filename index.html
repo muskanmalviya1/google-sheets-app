@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSKAN Google Sheet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>MUSKAN Google Sheets </h2>
+  <div>
+    <input id="newRow" placeholder="Enter values">
+    <button onclick="appendRow()">Add Row</button>
+  </div>
+
+  <div>
+    <input id="Range" placeholder="Enter range">
+    <input id="Values" placeholder="Enter values">
+    <button onclick="addAtRange()">Add at Range</button>
+  </div>
+
+  <div>
+    <input id="clearRange" placeholder="Enter range">
+    <button onclick="clearRange()">Clear Data</button>
+  </div>
+
+  <h3>Sheet Data:</h3>
+  <table id="sheetTable">
+    <thead id="tableHead"></thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
